@@ -100,10 +100,7 @@ pymatgen==2023.8.10
 | 11                | Prediction                                                | Block 4           | Optimal model & test set                                                | Prediction of test set                                                                                     |
 | 12                | Model performance evaluation                              | Block 4           | Prediction, true labels, and features of test set                       | Statistics table of prediction & true values, evaluation indicators of model & data analysis figures for prediction results |
 
-
-
-
-
+```
 ## Sample Input and Output
 
 ### Input
