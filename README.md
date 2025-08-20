@@ -134,5 +134,7 @@ pymatgen==2023.8.10
 7. **Model Evaluation**  
    - `results/output-ml/ml-cn-xmu-(JmolNN)/MLPmodel-20250115_1903/Pre_Analysis`
 
+# Publications
 
-
+## The Program:
+Xue Han, Haodong Yao, Fei Zhan,  Xueqi Song, Junfang Zhao*, Haifeng Zhao*. A new framework for X-ray absorption spectroscopy data analysis based on machine learning: XASDAML[J]. J. Synchrotron Rad. 32, https://doi.org/10.1107/S1600577525005351
