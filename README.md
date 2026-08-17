@@ -136,3 +136,10 @@ pymatgen==2023.8.10
 
 ## The Program:
 Xue Han, Haodong Yao, Fei Zhan, Xueqi Song, Junfang Zhao*, Haifeng Zhao*. A new framework for X-ray absorption spectroscopy data analysis based on machine learning: XASDAML. J. Synchrotron Rad. 2025, 32(5): 1244-1256. https://doi.org/10.1107/S1600577525005351
+
+# Related Software
+
+Two complementary tools are available for common XAS analysis tasks:
+
+- **[Spectrum Matching Software](https://docs.ihep.ac.cn/link/AA9C3A30188A4945F9BAE364E8541AA95C)** compares a query XAS spectrum with reference spectra to identify closely matching spectral profiles, supporting rapid qualitative identification and interpretation.
+- **[PCALCF](https://docs.ihep.ac.cn/link/AAF9A02D2FDEF64AED9BB07E00D1414ED4)** provides principal component analysis (PCA) and linear combination fitting (LCF) for estimating the number of significant components and quantifying their contributions in XAS datasets.
